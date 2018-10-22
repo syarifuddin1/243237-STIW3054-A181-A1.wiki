@@ -1,1 +1,23 @@
-Welcome to the 243237-STIW3054-A181-A1 wiki!
+Individual Assignment (1) - Read data from https://ms.wikipedia.org/wiki/Malaysia[Wikipedia] and convert into new Excel file.
+
+### Output:-
+![output](https://user-images.githubusercontent.com/34786839/47305520-43f0f400-d65c-11e8-8acd-b41eb19c9486.PNG)
+
+### Excel:-
+![excel](https://user-images.githubusercontent.com/34786839/47305537-55d29700-d65c-11e8-8c57-34bddfb686f9.PNG)
+
+
+
+### UML Diagram:-
+
+
+### Jar File
+1. https://poi.apache.org/[Apache POI]
+2. https://jsoup.org/download[Jsoup]
+
+### Reference
+1. http://poi.apache.org/components/spreadsheet/quick-guide.html[POI]
+2. https://medium.com/@ssaurel/generating-microsoft-excel-xlsx-files-in-java-9508d1b521d9[Learn To generate Excel]
+3. http://zetcode.com/java/jsoup/[Jsoup ]
+4. https://www.mkyong.com/java/jsoup-html-parser-hello-world-examples/[Basic Jsoup]
+
