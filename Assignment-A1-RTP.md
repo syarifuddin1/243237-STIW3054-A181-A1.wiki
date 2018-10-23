@@ -1,4 +1,4 @@
-Individual Assignment (1) - Read data from (https://ms.wikipedia.org/wiki/Malaysia)[Wikipedia] and convert into new Excel file.
+Individual Assignment (1) - Read data from [Wikipedia](https://ms.wikipedia.org/wiki/Malaysia) and convert into new Excel file.
 
 ### Output:-
 ![output](https://user-images.githubusercontent.com/34786839/47305678-cd082b00-d65c-11e8-85f3-1532903e4545.PNG)
